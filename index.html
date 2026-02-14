@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>💕 For Beyda</title>
+    <meta name="description" content="A special Valentine's Day message for Beyda from Cem">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Music Toggle -->
+    <button id="music-toggle" class="music-btn" aria-label="Toggle music">
+        <span class="music-icon">🔇</span>
+    </button>
+
+    <!-- Floating Hearts Background -->
+    <div id="hearts-bg" class="hearts-background"></div>
+
+    <!-- Screen 1: Intro -->
+    <section id="screen-intro" class="screen active">
+        <div class="intro-content">
+            <div class="intro-text" id="intro-line-1">
+                <span class="sparkle">✨</span>
+                Hey Beyda…
+                <span class="sparkle">✨</span>
+            </div>
+            <div class="intro-text hidden" id="intro-line-2">
+                Sana bir sorum var 🤔
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 2: The Question -->
+    <section id="screen-question" class="screen">
+        <div class="question-content">
+            <div class="question-heart-anim">
+                <div class="beating-heart">❤️</div>
+            </div>
+            <h1 class="question-text">
+                Beydoşum sonsuza kadar<br>benimle sevgili olur musun?
+            </h1>
+            <p class="question-subtitle">💕</p>
+            <div class="buttons-container">
+                <button id="btn-yes" class="btn btn-yes">
+                    Evet! 💖
+                </button>
+                <button id="btn-no" class="btn btn-no">
+                    Hayır 😢
+                </button>
+            </div>
+            <div id="no-tooltip" class="no-tooltip hidden"></div>
+        </div>
+    </section>
+
+    <!-- Screen 3: Celebration -->
+    <section id="screen-celebration" class="screen">
+        <canvas id="confetti-canvas"></canvas>
+        <div class="celebration-content">
+            <div class="celebration-hearts" id="heart-rain"></div>
+            <div class="celebration-text">
+                <div class="celebrate-emoji">🎉💕🎉</div>
+                <h1 class="celebrate-title">Biliyordum!</h1>
+                <p class="celebrate-message">
+                    Sevgililer Günün Kutlu Olsun Beydoşum!<br>
+                    <span class="highlight">Seninle geçen her gün daha güzel.</span>
+                </p>
+                <div class="love-signature">
+                    Seni sonsuza kadar seviyorum ❤️<br>
+                    <span class="signature">— Cem</span>
+                </div>
+            </div>
+            <div class="easter-egg-container">
+                <button id="easter-egg" class="easter-egg-btn">
+                    <span class="ee-heart">💝</span>
+                </button>
+                <div id="easter-egg-msg" class="easter-egg-message hidden">
+                    <p>P.S. — Bugün de çok güzelsin 😘</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
